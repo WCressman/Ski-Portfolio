@@ -5,7 +5,7 @@ export function Home() {
   return (
     <>
       <header id="hero">
-        <h1>just another waterloo cs undergrad</h1>
+        <h1>william cressman, waterloo cs</h1>
       </header>
       <section id="trails">
         <SkiSignPost>

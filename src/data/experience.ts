@@ -1,6 +1,5 @@
 // Content for the work experience page, taken from the resume. Each
-// category's list is in order of importance: the first entry is the one shown
-// when the category is opened.
+// category's list is shown top to bottom in this order.
 
 import technicalWork from '../assets/Experience Polaroid Photos/TechnicalWork.webp'
 import skiInstructor from '../assets/Experience Polaroid Photos/SkiInstuctor.webp'

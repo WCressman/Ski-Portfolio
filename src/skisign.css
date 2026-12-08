@@ -64,14 +64,39 @@
   --paint-edge: #0b0a09;
 }
 
-/* Carved-out square with the painted symbol left standing */
+/* Carved-out square with the painted symbol left standing. The bare wood
+   shows a few growth rings. A sign board comes from a trunk far wider than
+   this square, so the rings' centre sits well off the badge and only a
+   handful of broad, gently curving arcs cross it. Each sign has its centre
+   in a different place (--ring-at) so the badges don't look identical. */
 .skisign__badge {
+  --ring-at: -120% 220%;
+
   flex: none;
   width: 64px;
   height: 64px;
   display: grid;
   place-items: center;
-  background: var(--wood);
+  background:
+    repeating-radial-gradient(
+      circle at var(--ring-at),
+      transparent 0 15px,
+      rgba(150, 100, 55, 0.28) 15.5px 16.5px,
+      transparent 17px 26px,
+      rgba(150, 100, 55, 0.2) 26.5px 27.3px,
+      transparent 27.8px 34px
+    ),
+    var(--wood);
+}
+
+.skisign--blue .skisign__badge {
+  --ring-at: 230% -140%;
+}
+.skisign--black .skisign__badge {
+  --ring-at: -150% -90%;
+}
+.skisign--double-black .skisign__badge {
+  --ring-at: 240% 180%;
 }
 
 .skisign__badge svg {
