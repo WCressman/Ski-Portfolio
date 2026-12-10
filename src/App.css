@@ -68,6 +68,57 @@
   padding: 0 16px 40px;
 }
 
+/* CS webring links, in the bottom-left corner of the page (not the screen,
+   so it doesn't follow you as you scroll). Placed against body rather than
+   the centred page column, so it hugs the left edge on wide screens too, and
+   it sits in the space under the last sign. Black on the snow in the home
+   photo. */
+.webring {
+  position: absolute;
+  left: 16px;
+  bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 20px;
+  line-height: 1;
+
+  a {
+    display: flex;
+    align-items: center;
+    color: #24211d;
+    text-decoration: none;
+    opacity: 0.8;
+    transition: opacity 0.15s ease;
+  }
+
+  a:hover,
+  a:focus-visible {
+    opacity: 1;
+  }
+
+  img {
+    display: block;
+    width: 24px;
+    height: auto;
+  }
+
+  /* Narrow screens: the bottom-left of the page is the dark creek rather
+     than snow, so it turns white, with a soft shadow that keeps it readable
+     if it ends up over snow. */
+  @media (max-width: 800px) {
+    a {
+      color: #fff;
+      opacity: 0.9;
+      text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6);
+    }
+
+    img {
+      filter: invert(1) drop-shadow(0 1px 2px rgba(0, 0, 0, 0.6));
+    }
+  }
+}
+
 #next-steps {
   display: flex;
   border-top: 1px solid var(--border);
